@@ -1,0 +1,17 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "pyenv": {
+    "enabled": false
+  },
+  "packageRules": [
+    {
+      "groupName": "minor/patch pip dependencies",
+      "matchManagers": [
+        "pip_requirements"
+      ]
+    }
+  ]
+}
